@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Character Sources — Level 8 Fire Giant Goliath Barbarian</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e6dfd6; color: #3b2a22; font-family: 'IBM Plex Sans', system-ui, sans-serif; }
+  .wrap { max-width: 1440px; margin: 0 auto; padding: 28px 48px 40px; }
+  h1 { font-family: 'Bitter', serif; font-size: 40px; margin: 0; text-align: center; letter-spacing: .5px; }
+  .sub { text-align: center; color: #5a4a40; margin: 6px 0 4px; font-size: 16px; }
+  .legend { text-align: center; font-size: 14px; color: #4a3b32; margin-bottom: 18px; }
+  .g { color: #14532d; background: #bbf7d0; border-radius: 4px; padding: 0 4px; font-weight: 700; }
+  h2 { font-family: 'Bitter', serif; font-size: 20px; margin: 0 0 10px; }
+  .stats { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; margin-bottom: 20px; }
+  .stat { background: #3b2a22; color: #fff; border-radius: 14px; padding: 12px 16px; }
+  .stat .k { font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: #d9c9bd; font-weight: 700; }
+  .stat .v { font-size: 22px; font-weight: 700; margin: 2px 0; }
+  .stat .v .g { color: #bbf7d0; background: #166534; }
+  .stat .how { font-size: 13px; color: #eadfd5; line-height: 1.45; }
+  .cols { column-count: 3; column-gap: 20px; }
+  .card { break-inside: avoid; background: #fff; border-radius: 16px; padding: 16px 20px 14px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-left: 6px solid var(--c); }
+  .card.new { background: #dcfce7; }
+  .tag { display: inline-block; font-family: 'IBM Plex Sans', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; color: #fff; background: var(--c); border-radius: 999px; padding: 3px 10px; vertical-align: middle; }
+  .card h2 { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { font-size: 14.5px; line-height: 1.5; padding: 6px 0; border-top: 1px solid #efe6dd; }
+  li:first-child { border-top: 0; }
+  li b { font-weight: 700; }
+  .lv { font-size: 11px; font-weight: 700; color: #5a4a40; background: #efe6dd; border-radius: 6px; padding: 1px 6px; margin-left: 4px; white-space: nowrap; }
+  .card.new .lv { background: #bbf7d0; color: #14532d; }
+  .note { font-size: 13px; color: #5a4a40; margin-top: 6px; }
+  .gnav{position:fixed; top:14px; right:14px; z-index:1000;}
+  .gnav summary{list-style:none; cursor:pointer; display:flex; align-items:center; gap:8px; background:#fff; color:#3b2a22; border-radius:999px; padding:10px 18px; font-size:15px; font-weight:600; box-shadow:0 2px 10px rgba(0,0,0,.18); user-select:none;}
+  .gnav summary::-webkit-details-marker{display:none}
+  .gnav summary:hover{background:#f6efe8}
+  .gnav summary:focus-visible, .gnav a:focus-visible{outline:3px solid #b5462c; outline-offset:2px}
+  .gnav summary svg{transition:transform .15s}
+  .gnav details[open] summary svg{transform:rotate(180deg)}
+  .gnav .gmenu{position:absolute; right:0; top:50px; min-width:260px; background:#fff; border-radius:14px; padding:6px; box-shadow:0 8px 24px rgba(0,0,0,.22);}
+  .gnav .gmenu a{display:block; padding:12px 14px; border-radius:10px; color:#3b2a22; text-decoration:none; font-size:15px; font-weight:600;}
+  .gnav .gmenu a:hover{background:#f6efe8; color:#7a2c1a}
+  .gnav .gmenu a[aria-current="page"]{background:#f2e3da; color:#b5462c}
+  @media (max-width: 1100px) { .cols { column-count: 2; } .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (max-width: 720px) { .cols { column-count: 1; } .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } .wrap { padding: 20px 16px 32px; } h1 { font-size: 28px; } .gnav { position: static; margin: 12px 16px 0; } }
+</style>
+</head>
+<body>
+<nav class="gnav" aria-label="Pages"><details><summary>Pages <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="#3b2a22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="gmenu"><a href="index.html">Home</a><a href="turn-flowchart.html">Turn Flowchart</a><a href="attack-damage-calculator.html">Attack Damage Calculator</a><a href="character-sources.html" aria-current="page">Character Sources</a></div></details></nav>
+<div class="wrap">
+  <h1>CHARACTER SOURCES</h1>
+  <div class="sub">Level <span class="g">8</span> Fire Giant Goliath · Berserker Barbarian · Soldier background</div>
+  <div class="legend"><span class="g">Green</span> = new at Level 8 + Slasher. Everything below is grouped by where it comes from.</div>
+
+  <div class="stats">
+    <div class="stat"><div class="k">Hit Points</div><div class="v"><span class="g">97</span></div><div class="how">Barbarian d12 Hit Die + Constitution +3 each level (your rolls)</div></div>
+    <div class="stat"><div class="k">Armor Class</div><div class="v">16</div><div class="how">Barbarian Unarmored Defense: 10 + DEX 2 + CON 3, + 1 Ring of Protection</div></div>
+    <div class="stat"><div class="k">Speed</div><div class="v">45 ft</div><div class="how">35 Goliath + 10 Barbarian Fast Movement</div></div>
+    <div class="stat"><div class="k">Initiative</div><div class="v">+2, Advantage</div><div class="how">DEX +2; Advantage from Barbarian Feral Instinct</div></div>
+    <div class="stat"><div class="k">Strength</div><div class="v"><span class="g">18</span> (<span class="g">+4</span>)</div><div class="how"><span class="g">+1 from Slasher</span> (Lvl 8). Sets your attack, damage and Topple DC</div></div>
+    <div class="stat"><div class="k">Proficiency Bonus</div><div class="v">+3</div><div class="how">Level-based. Becomes +4 at Level 9. Sets Goliath Fire uses (3)</div></div>
+  </div>
+
+  <div class="cols">
+
+    <div class="card" style="--c:#b5462c">
+      <h2>Barbarian <span class="tag">Class · Lvl 8</span></h2>
+      <ul>
+        <li><b>Basics:</b> d12 Hit Die · Saves: Strength, Constitution · Light and Medium armor, Shields · Simple and Martial weapons · 2 class skills (your picks)</li>
+        <li><b>Rage</b> <span class="lv">Lvl 1</span> Bonus action. 4 uses. Resistance to Bludgeoning, Piercing, Slashing. +2 melee damage. Advantage on STR checks and saves</li>
+        <li><b>Unarmored Defense</b> <span class="lv">Lvl 1</span> AC = 10 + DEX + CON; a shield still works</li>
+        <li><b>Weapon Mastery</b> <span class="lv">Lvl 1</span> Use the mastery of 3 weapon types (swap on a Long Rest)</li>
+        <li><b>Danger Sense</b> <span class="lv">Lvl 2</span> Advantage on DEX saves against effects you can see</li>
+        <li><b>Reckless Attack</b> <span class="lv">Lvl 2</span> Advantage on your STR attacks this turn; enemies get Advantage against you</li>
+        <li><b>Primal Knowledge</b> <span class="lv">Lvl 3</span> One more class skill. While Raging, Acrobatics, Intimidation, Perception, Stealth and Survival checks can use STR</li>
+        <li><b>Ability Score Improvement</b> <span class="lv">Lvl 4</span> Sentinel · <span class="lv">Lvl 8</span> <span class="g">Slasher</span></li>
+        <li><b>Extra Attack</b> <span class="lv">Lvl 5</span> Two attacks per Attack action</li>
+        <li><b>Fast Movement</b> <span class="lv">Lvl 5</span> +10 ft Speed (not in Heavy armor)</li>
+        <li><b>Feral Instinct</b> <span class="lv">Lvl 7</span> Advantage on Initiative rolls</li>
+        <li><b>Instinctive Pounce</b> <span class="lv">Lvl 7</span> When you Rage, move up to half your Speed</li>
+        <li class="note">Next: Brutal Strike and Rage Damage +3 at Lvl 9.</li>
+      </ul>
+    </div>
+
+    <div class="card" style="--c:#8a5c00">
+      <h2>Berserker <span class="tag">Subclass · Lvl 3+</span></h2>
+      <ul>
+        <li><b>Frenzy</b> <span class="lv">Lvl 3</span> Raging + Reckless Attack: the first target you hit each turn takes extra damage, a number of d6 equal to your Rage Damage (+2, so 2d6)</li>
+        <li><b>Mindless Rage</b> <span class="lv">Lvl 6</span> Immune to Charmed and Frightened while Raging</li>
+        <li class="note">Coming: Retaliation (Lvl 10), Intimidating Presence (Lvl 14).</li>
+      </ul>
+    </div>
+
+    <div class="card" style="--c:#a8501d">
+      <h2>Fire Giant Goliath <span class="tag">Species</span></h2>
+      <ul>
+        <li><b>Speed 35 ft</b> (the base of your 45 ft)</li>
+        <li><b>Giant Ancestry: Fire's Burn</b> When you hit and deal damage, add 1d10 fire damage. Uses = Proficiency Bonus (3) per Long Rest</li>
+        <li><b>Large Form</b> <span class="lv">Lvl 5</span> Bonus action, 1 per Long Rest. Become Large for 10 min: Advantage on STR checks, +10 ft Speed</li>
+        <li><b>Powerful Build</b> Advantage on checks to end the Grappled condition. You count as one size larger for carrying, pushing, dragging and lifting</li>
+      </ul>
+    </div>
+
+    <div class="card" style="--c:#2f6db5">
+      <h2>Soldier <span class="tag">Background</span></h2>
+      <ul>
+        <li><b>Origin feat:</b> Savage Attacker (see Feats)</li>
+        <li><b>Skills:</b> Athletics, Intimidation</li>
+        <li><b>Tool:</b> one Gaming Set (your pick)</li>
+        <li><b>Ability scores:</b> +2/+1 (or +1/+1/+1) among Strength, Dexterity, Constitution, applied at character creation</li>
+        <li><b>Starting gear:</b> Spear, Shortbow, 20 Arrows, Gaming Set, Healer's Kit, Quiver, Traveler's Clothes, 14 GP (or 50 GP instead)</li>
+      </ul>
+    </div>
+
+    <div class="card" style="--c:#6b4ea1">
+      <h2>Feats <span class="tag">Soldier + Lvl 4</span></h2>
+      <ul>
+        <li><b>Savage Attacker</b> <span class="lv">Soldier</span> Once per turn, reroll a weapon's damage dice and use either total</li>
+        <li><b>Sentinel</b> <span class="lv">Lvl 4</span> Opportunity attacks stop the target (Speed 0). You can make one even if they Disengage, and when they hit someone other than you</li>
+      </ul>
+    </div>
+
+    <div class="card new" style="--c:#16a34a">
+      <h2>Slasher <span class="tag">Feat · Lvl 8 · new</span></h2>
+      <ul>
+        <li><b>+1 Strength</b> (17 → 18)</li>
+        <li><b>Hamstring</b> Once per turn, a slashing hit cuts the target's Speed by 10 ft until your next turn</li>
+        <li><b>Enhanced Critical</b> A slashing crit gives the target Disadvantage on attack rolls until your next turn</li>
+        <li class="note">Works with Battleaxe, Longsword, Greataxe. Not the Trident (piercing).</li>
+      </ul>
+    </div>
+
+    <div class="card" style="--c:#6f6259">
+      <h2>Magic items <span class="tag">Gear</span></h2>
+      <ul>
+        <li><b>Battleaxe +1</b> +1 to attack and damage (your main weapon)</li>
+        <li><b>Longsword +1</b> +1 to attack and damage</li>
+        <li><b>Ring of Protection</b> +1 AC and +1 to all saving throws (needs attunement)</li>
+        <li class="note">Greataxe and Trident are mundane.</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>
